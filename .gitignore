@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+game/
+build/
+mods/
+*.iso
+*.ISO
+*.pac
+*.pck
+*.BIN
+*.ELF
+*.elf
